@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-replay-kit"
+version = "0.1.0"
+description = "Turn real agent workspaces and session logs into resettable, verifiable, exportable long-horizon tasks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Hitchcock-Traveller"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "jsonschema>=4.20"]
+viz = ["matplotlib>=3.8"]
+
+[project.scripts]
+ark = "agent_replay_kit.cli:main"
+agent-replay-kit = "agent_replay_kit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_replay_kit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

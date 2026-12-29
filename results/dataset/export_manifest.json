@@ -1,0 +1,40 @@
+{
+  "out_dir": "C:\\Users\\rog\\Desktop\\agent-replay-kit\\results\\dataset",
+  "formats": [
+    "sft",
+    "dpo",
+    "benchmark"
+  ],
+  "include_unverified": false,
+  "counts": {
+    "trajectories_scanned": 84,
+    "pass": 36,
+    "fail": 36,
+    "unverified": 12,
+    "sft_records": 0,
+    "dpo_pairs": 0,
+    "benchmark_tasks": 12,
+    "sft_skipped_invalid": 0,
+    "dpo_skipped_instruction_mismatch": 0,
+    "schema_invalid_skipped": 0,
+    "repaired_interrupted_steps_total": 0,
+    "dropped_orphan_results_total": 0,
+    "redactions_applied_total": 0
+  },
+  "files": {
+    "sft.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "dpo.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "benchmark.jsonl": {
+      "sha256": "73fc655c8b3e6068fda54a47fc5dc29a85015a60d945bc4460931cb9f6e0f939",
+      "bytes": 30518
+    }
+  },
+  "include_unverified_warning": null,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,34 @@
+{
+  "llm_training": {
+    "trajectories_scanned": 84,
+    "pass": 36,
+    "fail": 36,
+    "unverified": 12,
+    "sft_records": 0,
+    "dpo_pairs": 0,
+    "benchmark_tasks": 12,
+    "sft_skipped_invalid": 0,
+    "dpo_skipped_instruction_mismatch": 0,
+    "schema_invalid_skipped": 0,
+    "repaired_interrupted_steps_total": 0,
+    "dropped_orphan_results_total": 0,
+    "redactions_applied_total": 0
+  },
+  "reference_fixtures": {
+    "trajectories_scanned": 84,
+    "pass": 36,
+    "fail": 36,
+    "unverified": 12,
+    "sft_records": 12,
+    "dpo_pairs": 12,
+    "benchmark_tasks": 0,
+    "sft_skipped_invalid": 0,
+    "dpo_skipped_instruction_mismatch": 0,
+    "schema_invalid_skipped": 0,
+    "repaired_interrupted_steps_total": 0,
+    "dropped_orphan_results_total": 0,
+    "redactions_applied_total": 0
+  },
+  "inputs": 1,
+  "task_roots": 3
+}

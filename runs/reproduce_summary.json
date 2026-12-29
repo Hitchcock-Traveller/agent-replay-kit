@@ -1,0 +1,56 @@
+{
+  "failed_stage": null,
+  "stages": [
+    {
+      "exit_code": 0,
+      "log": "docs/logs/reproduce_pytest.log",
+      "name": "pytest",
+      "wall_sec": 5.425735000004352
+    },
+    {
+      "exit_code": 0,
+      "log": "docs/logs/reproduce_build_scenarios.log",
+      "name": "build_scenarios",
+      "wall_sec": 7.356513600003382
+    },
+    {
+      "exit_code": 0,
+      "name": "track_a",
+      "reason": "skipped_by_flag",
+      "status": "SKIPPED",
+      "wall_sec": 0.0
+    },
+    {
+      "exit_code": 0,
+      "log": "docs/logs/reproduce_track_b.log",
+      "name": "track_b",
+      "wall_sec": 38.88591360000282
+    },
+    {
+      "exit_code": 0,
+      "log": "docs/logs/reproduce_crosscheck.log",
+      "name": "crosscheck",
+      "wall_sec": 5.973520499996084
+    },
+    {
+      "exit_code": 0,
+      "log": "docs/logs/reproduce_export_all.log",
+      "name": "export_all",
+      "wall_sec": 0.1445973000008962
+    },
+    {
+      "exit_code": 0,
+      "log": "docs/logs/reproduce_figures.log",
+      "name": "figures",
+      "wall_sec": 0.8130400000009104
+    }
+  ],
+  "status": "PASS",
+  "track_b_metrics": {
+    "cli_errors": 0,
+    "correct_pass_rate": 1.0,
+    "faulty_interception_rate": 1.0,
+    "no_sidecar_unverified_rate": 1.0
+  },
+  "wall_time_sec": 58.62760040000285
+}

@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-replay-kit.local/schemas/ark.schema.v1.json",
+  "title": "Agent Replay Kit trajectory",
+  "type": "object",
+  "required": ["schema_version", "trajectory_id", "task", "run", "steps", "outcome", "provenance"],
+  "properties": {
+    "schema_version": {"const": "ark.schema/v1"},
+    "trajectory_id": {"type": "string", "minLength": 1},
+    "task": {
+      "type": "object",
+      "required": ["task_id", "title", "scenario", "instruction", "language", "tags", "snapshot_sha256"],
+      "properties": {
+        "task_id": {"type": "string"},
+        "title": {"type": "string"},
+        "scenario": {"type": "string"},
+        "instruction": {"type": "string"},
+        "language": {"type": "string"},
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "snapshot_sha256": {"type": ["string", "null"]}
+      }
+    },
+    "run": {
+      "type": "object",
+      "required": ["run_id", "started_at", "ended_at", "duration_ms", "agent", "environment", "source"],
+      "properties": {
+        "run_id": {"type": "string"},
+        "started_at": {"type": "string"},
+        "ended_at": {"type": ["string", "null"]},
+        "duration_ms": {"type": "number", "minimum": 0},
+        "agent": {
+          "type": "object",
+          "required": ["framework", "model", "policy"],
+          "properties": {
+            "framework": {"type": "string"},
+            "model": {"type": ["string", "null"]},
+            "policy": {"type": ["string", "null"]}
+          }
+        },
+        "environment": {"type": "object"},
+        "source": {
+          "type": "object",
+          "required": ["kind", "source_file_sha256", "redactions_applied", "path_rebases", "re_executed_steps", "simulated_steps", "skipped_unsafe_steps"],
+          "properties": {
+            "kind": {"type": "string"},
+            "source_file_sha256": {"type": ["string", "null"]},
+            "redactions_applied": {"type": "integer", "minimum": 0},
+            "path_rebases": {"type": "integer", "minimum": 0},
+            "re_executed_steps": {"type": "integer", "minimum": 0},
+            "simulated_steps": {"type": "integer", "minimum": 0},
+            "skipped_unsafe_steps": {"type": "integer", "minimum": 0}
+          }
+        }
+      }
+    },
+    "steps": {"type": "array", "items": {"$ref": "#/$defs/step"}},
+    "outcome": {
+      "type": "object",
+      "required": ["verdict", "exit_code", "checks_passed", "checks_total", "self_report_consistent", "verified_at"],
+      "properties": {
+        "verdict": {"enum": ["PASS", "FAIL", "UNVERIFIED"]},
+        "exit_code": {"type": "integer"},
+        "checks_passed": {"type": "integer", "minimum": 0},
+        "checks_total": {"type": "integer", "minimum": 0},
+        "self_report_consistent": {"type": ["boolean", "null"]},
+        "verified_at": {"type": ["string", "null"]}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"verdict": {"const": "PASS"}}},
+          "then": {"properties": {"exit_code": {"const": 0}}}
+        },
+        {
+          "if": {"properties": {"verdict": {"const": "FAIL"}}},
+          "then": {"properties": {"exit_code": {"const": 1}}}
+        },
+        {
+          "if": {"properties": {"verdict": {"const": "UNVERIFIED"}}},
+          "then": {"properties": {"exit_code": {"const": 2}}}
+        }
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["license", "collector", "deidentified", "synthetic_cot"],
+      "properties": {
+        "license": {"type": "string"},
+        "collector": {"type": "string"},
+        "deidentified": {"type": "boolean"},
+        "synthetic_cot": {"type": "boolean"}
+      }
+    }
+  },
+  "$defs": {
+    "step": {
+      "type": "object",
+      "required": ["step_index", "step_id", "tool_call_id", "parent_step_id", "timestamp_start", "timestamp_end", "duration_ms", "tool_name", "arguments", "result", "feedback", "artifacts", "replay"],
+      "properties": {
+        "step_index": {"type": "integer", "minimum": 0},
+        "step_id": {"type": "string"},
+        "tool_call_id": {"type": "string", "minLength": 1},
+        "parent_step_id": {"type": ["string", "null"]},
+        "timestamp_start": {"type": ["string", "null"]},
+        "timestamp_end": {"type": ["string", "null"]},
+        "duration_ms": {"type": "number", "minimum": 0},
+        "tool_name": {"type": "string", "minLength": 1},
+        "arguments": {"type": "object"},
+        "result": {
+          "type": "object",
+          "required": ["content", "sha256", "stored_sha256", "truncated", "original_bytes"],
+          "properties": {
+            "content": {"type": ["string", "null"]},
+            "sha256": {"type": "string"},
+            "stored_sha256": {"type": "string"},
+            "truncated": {"type": "boolean"},
+            "original_bytes": {"type": "integer", "minimum": 0}
+          }
+        },
+        "feedback": {
+          "type": "object",
+          "required": ["exit_code", "ok", "status", "error_type"],
+          "properties": {
+            "exit_code": {"type": ["integer", "null"]},
+            "ok": {"type": "boolean"},
+            "status": {"enum": ["ok", "error", "interrupted", "orphan_result"]},
+            "error_type": {"type": ["string", "null"]}
+          }
+        },
+        "artifacts": {
+          "type": "object",
+          "required": ["created", "modified", "deleted"],
+          "properties": {
+            "created": {"type": "array", "items": {"type": "object"}},
+            "modified": {"type": "array", "items": {"type": "object"}},
+            "deleted": {"type": "array", "items": {"type": "object"}}
+          }
+        },
+        "replay": {
+          "type": "object",
+          "required": ["status"],
+          "properties": {
+            "status": {"type": ["string", "null"]},
+            "feedback_match": {"type": ["boolean", "null"]}
+          }
+        }
+      }
+    }
+  }
+}

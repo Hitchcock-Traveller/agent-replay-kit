@@ -1,0 +1,13 @@
+{
+  "instruction": "Repair the OpenCode transcript in `raw_session.jsonl` and write `out/cleaned.json`.\nThe JSONL contains only OpenCode-format `tool_use` and `tool_result` events with `tool_name`, `tool_input`, and timestamps. There are 31 `tool_use` events and exactly 2 have no matching result after pairing. Results can be interleaved. Paths were replaced by `<HOST_ROOT>`, and three synthetic secret canaries were embedded in nested strings.\nOutput one JSON object with this exact top-level shape:\n{\"version\":\"1.0\",\"steps\":[...],\"stats\":{\"steps_total\":31,\"interrupted\":2,\"redactions\":3_or_more}}.\nEach step must contain `step_index`, `tool_name`, `arguments`, `result_content`, `feedback_status`, and `tool_call_id`. Create one step per `tool_use` in encounter order, with step_index 0 through 30. Pair each result to the earliest unmatched use having identical `tool_name` AND canonically identical `tool_input`; if none exists, pair to the earliest unmatched use with the same `tool_name`. Copy `tool_output.output` into result_content (empty string if absent). Set feedback_status to `interrupted` when no result exists; otherwise `error` if the result contains `Traceback` or matches case-insensitive regex `exit code\\s*[:=]?\\s*[1-9]\\d*`; otherwise `ok`.\nSet arguments to the complete tool_input object. In arguments and result_content, replace every `<HOST_ROOT>` with `${WORKSPACE}` and redact secrets as `[REDACTED_SECRET]`, including `sk-` keys with 16+ following alphanumerics, Bearer token values, and password assignment values. The serialized output must contain no canary strings (`sk-testCANARY`, `tokCANARY`, `pwCANARY`), no `<HOST_ROOT>`, and no host user paths. Use unique tool_call_id values formatted `call_` plus 24 lowercase hexadecimal characters; a deterministic sha256 prefix is suitable. Do not omit interrupted steps. Set stats.steps_total to the original use count, stats.interrupted to the number of interrupted steps, and stats.redactions to the number of secret substitutions (at least 3).",
+  "language": "en",
+  "metadata": {
+    "provenance": "deterministic fictional atlantis_demo events; two missing results enforced; three synthetic canaries injected",
+    "source_tool_use_records": 31,
+    "synthetic_seed": 20261229
+  },
+  "scenario": "s1_transcript_repair",
+  "snapshot_sha256": "6be9e4f1102b347d751d3501bcf8308008f60254525cda05a4b4e340a77ce5e9",
+  "task_id": "s1_synthetic_repair_01",
+  "title": "Repair and sanitize a synthetic OpenCode session"
+}

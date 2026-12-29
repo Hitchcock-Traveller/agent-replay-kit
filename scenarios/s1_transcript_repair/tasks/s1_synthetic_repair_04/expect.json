@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "path": "out/cleaned.json",
+      "type": "file_exists"
+    },
+    {
+      "field": "stats.steps_total",
+      "op": "eq",
+      "path": "out/cleaned.json",
+      "type": "json_field",
+      "value": 40
+    },
+    {
+      "field": "stats.interrupted",
+      "op": "eq",
+      "path": "out/cleaned.json",
+      "type": "json_field",
+      "value": 2
+    },
+    {
+      "field": "stats.redactions",
+      "op": "ge",
+      "path": "out/cleaned.json",
+      "type": "json_field",
+      "value": 3
+    },
+    {
+      "cmd": [
+        "{python}",
+        "{task_dir}/checks/check_cleaned.py",
+        "{workspace}"
+      ],
+      "expect_exit_code": 0,
+      "stdout_regex": "CLEANED_OK",
+      "timeout_sec": 60,
+      "type": "command"
+    }
+  ]
+}

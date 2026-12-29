@@ -1,0 +1,35 @@
+{
+  "out_dir": "C:\\Users\\rog\\Desktop\\agent-replay-kit\\results\\reference_fixtures",
+  "formats": [
+    "sft",
+    "dpo"
+  ],
+  "include_unverified": false,
+  "counts": {
+    "trajectories_scanned": 84,
+    "pass": 36,
+    "fail": 36,
+    "unverified": 12,
+    "sft_records": 12,
+    "dpo_pairs": 12,
+    "benchmark_tasks": 0,
+    "sft_skipped_invalid": 0,
+    "dpo_skipped_instruction_mismatch": 0,
+    "schema_invalid_skipped": 0,
+    "repaired_interrupted_steps_total": 0,
+    "dropped_orphan_results_total": 0,
+    "redactions_applied_total": 0
+  },
+  "files": {
+    "sft.jsonl": {
+      "sha256": "7550121d13bbe313fae9f33e2a4d60b82d6ededc4556b31c8a19eba10e7015ca",
+      "bytes": 33338
+    },
+    "dpo.jsonl": {
+      "sha256": "5fbdff56b1e4fdf0c7bc2e73d8f2771007104b6ce0285040727ed638adde4d47",
+      "bytes": 38096
+    }
+  },
+  "include_unverified_warning": null,
+  "license": "CC-BY-4.0"
+}

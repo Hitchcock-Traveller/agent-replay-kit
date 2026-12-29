@@ -1,0 +1,29 @@
+{
+  "scenarios": {
+    "s1_transcript_repair": {
+      "tasks": [
+        "s1_transcript_repair/tasks/s1_synthetic_repair_01",
+        "s1_transcript_repair/tasks/s1_synthetic_repair_02",
+        "s1_transcript_repair/tasks/s1_synthetic_repair_03",
+        "s1_transcript_repair/tasks/s1_synthetic_repair_04"
+      ]
+    },
+    "s2_cad_delivery": {
+      "tasks": [
+        "s2_cad_delivery/tasks/s2_box_plain",
+        "s2_cad_delivery/tasks/s2_plate_hole_d10",
+        "s2_cad_delivery/tasks/s2_plate_hole_d20_offcenter",
+        "s2_cad_delivery/tasks/s2_plate_thick_d16"
+      ]
+    },
+    "s3_rs_vegetation": {
+      "tasks": [
+        "s3_rs_vegetation/tasks/s3_vegetation_01",
+        "s3_rs_vegetation/tasks/s3_vegetation_02",
+        "s3_rs_vegetation/tasks/s3_vegetation_03",
+        "s3_rs_vegetation/tasks/s3_vegetation_04"
+      ]
+    }
+  },
+  "total_tasks": 12
+}

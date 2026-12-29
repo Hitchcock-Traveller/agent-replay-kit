@@ -1,0 +1,13 @@
+{
+  "files": {
+    "TASK_SPEC.md": {
+      "sha256": "bdf03184cc5aea5405a4131eeb7934a475ec6f3ea5c4a10fab9a96cd5c19d015",
+      "size": 2027
+    },
+    "raw_session.jsonl": {
+      "sha256": "702b83ded4f4638170e2e94603c1c67bc4f8fb821d2297598cb13c9d8a257f05",
+      "size": 12610
+    }
+  },
+  "snapshot_sha256": "6be9e4f1102b347d751d3501bcf8308008f60254525cda05a4b4e340a77ce5e9"
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "task_id": "quickstart_valid_mean",
+  "title": "Compute mean of valid rows from CSV",
+  "scenario": "quickstart",
+  "instruction": "Read data.csv in the workspace. Compute the arithmetic mean of the 'value' column for rows where 'valid' == 1. Write out/mean.json containing {\"mean\": <number>, \"count\": <int>} and out/summary.txt containing the line 'valid mean = <number>'.",
+  "language": "en",
+  "tags": ["quickstart", "csv", "verification"]
+}

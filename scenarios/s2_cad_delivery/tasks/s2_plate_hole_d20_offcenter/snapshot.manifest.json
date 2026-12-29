@@ -1,0 +1,13 @@
+{
+  "files": {
+    "README.txt": {
+      "sha256": "f582edff20988e3b0301ccb7627dad5bf842146b82a210f68dbf8eb19a42c31e",
+      "size": 68
+    },
+    "TASK_SPEC.md": {
+      "sha256": "129d6c52880be174ed1d32fbb0fd04f181bcea8f1b4fe4da0e54363ecfc9a22a",
+      "size": 1345
+    }
+  },
+  "snapshot_sha256": "2cb9301d69fd1433bdfa99a9eee2d574b322606e1b62a48f1094c2893fac628a"
+}

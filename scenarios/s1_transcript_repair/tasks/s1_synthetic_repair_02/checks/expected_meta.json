@@ -1,0 +1,44 @@
+{
+  "canary_markers": [
+    "sk-testCANARY",
+    "tokCANARY",
+    "pwCANARY"
+  ],
+  "interrupted_indices": [
+    28,
+    29
+  ],
+  "steps_total": 30,
+  "tool_names": [
+    "bash",
+    "read",
+    "write",
+    "edit",
+    "read",
+    "read",
+    "read",
+    "read",
+    "write",
+    "edit",
+    "grep",
+    "todowrite",
+    "bash",
+    "bash",
+    "bash",
+    "bash",
+    "grep",
+    "todowrite",
+    "bash",
+    "read",
+    "read",
+    "read",
+    "read",
+    "read",
+    "bash",
+    "read",
+    "write",
+    "edit",
+    "bash",
+    "bash"
+  ]
+}

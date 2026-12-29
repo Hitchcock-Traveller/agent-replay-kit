@@ -1,0 +1,109 @@
+{
+  "trajectories_checked": 11,
+  "pass_trajectories_checked": 2,
+  "pass_trajectories_clean": 2,
+  "trajectories_with_flags": 0,
+  "pass_with_ground_truth_flags": 0,
+  "all_clean": true,
+  "details": [
+    {
+      "trajectory": "runs/track_c/s1_session_repair_01/ollama_qwen3.5_9b_temp0.2_s9120/trajectory.json",
+      "task_id": "s1_session_repair_01",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.2",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s1_session_repair_01/ollama_qwen3.5_9b_temp0.8_s9180/trajectory.json",
+      "task_id": "s1_session_repair_01",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.8",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s1_session_repair_02/ollama_qwen3.5_9b_temp0.2_s9221/trajectory.json",
+      "task_id": "s1_session_repair_02",
+      "verdict": "PASS",
+      "policy": "llm_rollout_temp0.2",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s1_session_repair_02/ollama_qwen3.5_9b_temp0.8_s9281/trajectory.json",
+      "task_id": "s1_session_repair_02",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.8",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s1_session_repair_03/ollama_qwen3.5_9b_temp0.2_s9322/trajectory.json",
+      "task_id": "s1_session_repair_03",
+      "verdict": "PASS",
+      "policy": "llm_rollout_temp0.2",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s1_session_repair_03/ollama_qwen3.5_9b_temp0.8_s9382/trajectory.json",
+      "task_id": "s1_session_repair_03",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.8",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s1_session_repair_04/ollama_qwen3.5_9b_temp0.2_s9423/trajectory.json",
+      "task_id": "s1_session_repair_04",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.2",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s2_box_plain/ollama_qwen3.5_9b_temp0.2_s9120/trajectory.json",
+      "task_id": "s2_box_plain",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.2",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s2_box_plain/ollama_qwen3.5_9b_temp0.8_s9180/trajectory.json",
+      "task_id": "s2_box_plain",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.8",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s2_plate_hole_d10/ollama_qwen3.5_9b_temp0.2_s9221/trajectory.json",
+      "task_id": "s2_plate_hole_d10",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.2",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    },
+    {
+      "trajectory": "runs/track_c/s2_plate_hole_d10/ollama_qwen3.5_9b_temp0.8_s9281/trajectory.json",
+      "task_id": "s2_plate_hole_d10",
+      "verdict": "FAIL",
+      "policy": "llm_rollout_temp0.8",
+      "violation_count": 0,
+      "clean": true,
+      "hits": []
+    }
+  ]
+}

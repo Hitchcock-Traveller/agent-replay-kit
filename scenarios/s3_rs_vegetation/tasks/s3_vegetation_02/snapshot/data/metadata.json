@@ -1,0 +1,16 @@
+{
+  "width": 25,
+  "height": 19,
+  "bands": [
+    "B4",
+    "B2",
+    "B3",
+    "B8"
+  ],
+  "dtype": "float32_le",
+  "layout": "band_major",
+  "nodata": -9999,
+  "scale": 0.0001,
+  "offset": 0.0,
+  "threshold": 0.35
+}

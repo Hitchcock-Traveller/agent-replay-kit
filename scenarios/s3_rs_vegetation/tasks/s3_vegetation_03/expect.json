@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "path": "out/stats.json",
+      "type": "file_exists"
+    },
+    {
+      "field": "ndvi_mean",
+      "op": "approx",
+      "path": "out/stats.json",
+      "tol": 0.0005,
+      "type": "json_field",
+      "value": 0.4915521033325707
+    },
+    {
+      "field": "ndvi_std",
+      "op": "approx",
+      "path": "out/stats.json",
+      "tol": 0.0005,
+      "type": "json_field",
+      "value": 0.162522362417063
+    },
+    {
+      "field": "ndwi_mean",
+      "op": "approx",
+      "path": "out/stats.json",
+      "tol": 0.0005,
+      "type": "json_field",
+      "value": -0.356879046653696
+    },
+    {
+      "field": "veg_fraction",
+      "op": "approx",
+      "path": "out/stats.json",
+      "tol": 0.0005,
+      "type": "json_field",
+      "value": 0.9195402298850575
+    },
+    {
+      "field": "valid_ndvi_pixels",
+      "op": "eq",
+      "path": "out/stats.json",
+      "type": "json_field",
+      "value": 435
+    },
+    {
+      "cmd": [
+        "{python}",
+        "{task_dir}/checks/check_report.py",
+        "{workspace}"
+      ],
+      "expect_exit_code": 0,
+      "stdout_regex": "REPORT_OK",
+      "timeout_sec": 60,
+      "type": "command"
+    }
+  ]
+}

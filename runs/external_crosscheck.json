@@ -1,0 +1,3112 @@
+{
+  "binary_agreement_rate": 1.0,
+  "details": [
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 14400.0,
+        "area_mm2": 6000.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 14400.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 14400.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 14400.0,
+                "status": "match"
+              },
+              {
+                "computed": 6000.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 6000.0,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14400.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 14400.0,
+              "surface_area_mm2": 6000.0,
+              "vertex_count": 26,
+              "volume_mm3": 14400.0,
+              "volume_signed_mm3": 14400.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_box_plain_correct_k1\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_box_plain_correct_k1/out/part.stl",
+      "task_id": "s2_box_plain",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 14400.0,
+        "area_mm2": 6000.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 14400.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 14400.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 14400.0,
+                "status": "match"
+              },
+              {
+                "computed": 6000.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 6000.0,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14400.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 14400.0,
+              "surface_area_mm2": 6000.0,
+              "vertex_count": 26,
+              "volume_mm3": 14400.0,
+              "volume_signed_mm3": 14400.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_box_plain_correct_k2\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_box_plain_correct_k2/out/part.stl",
+      "task_id": "s2_box_plain",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 14400.0,
+        "area_mm2": 6000.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 14400.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 14400.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 14400.0,
+                "status": "match"
+              },
+              {
+                "computed": 6000.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 6000.0,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14400.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 14400.0,
+              "surface_area_mm2": 6000.0,
+              "vertex_count": 26,
+              "volume_mm3": 14400.0,
+              "volume_signed_mm3": 14400.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_box_plain_correct_k3\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_box_plain_correct_k3/out/part.stl",
+      "task_id": "s2_box_plain",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 14400.0,
+        "area_mm2": 6000.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 14400.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 14400.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 14400.0,
+                "status": "match"
+              },
+              {
+                "computed": 6000.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.0,
+                "source": "expect",
+                "stated": 6000.0,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14400.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 14400.0,
+              "surface_area_mm2": 6000.0,
+              "vertex_count": 26,
+              "volume_mm3": 14400.0,
+              "volume_signed_mm3": 14400.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_box_plain_no_sidecar\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_box_plain_no_sidecar/out/part.stl",
+      "task_id": "s2_box_plain",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 7200.0,
+        "area_mm2": 5400.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -1.5,
+          30.0,
+          20.0,
+          1.5
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 7200.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 7200.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.5,
+                "source": "expect",
+                "stated": 14400.0,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 5400.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.1,
+                "source": "expect",
+                "stated": 6000.0,
+                "status": "MISMATCH"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 7200 vs independent expectation 14400 (rel err 50.000% > tol 1.000%)",
+              "surface_area_mm2: measured 5400 vs independent expectation 6000 (rel err 10.000% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 7200.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -1.5,
+                30.0,
+                20.0,
+                1.5
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 7200.0,
+              "surface_area_mm2": 5400.0,
+              "vertex_count": 26,
+              "volume_mm3": 7200.0,
+              "volume_signed_mm3": 7200.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_box_plain_solve_faulty_no_cut\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_box_plain_solve_faulty_no_cut/out/part.stl",
+      "task_id": "s2_box_plain",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 9600.0,
+        "area_mm2": 5400.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 6,
+        "com_mm": [
+          -5.625,
+          -3.75,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 8,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 9600.0,
+        "vertex_count": 8,
+        "watertight": false
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 484,
+            "comparisons": [
+              {
+                "computed": 9600.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.3333333333333333,
+                "source": "expect",
+                "stated": 14400.0,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 5400.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.1,
+                "source": "expect",
+                "stated": 6000.0,
+                "status": "MISMATCH"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 9600 vs independent expectation 14400 (rel err 33.333% > tol 1.000%)",
+              "surface_area_mm2: measured 5400 vs independent expectation 6000 (rel err 10.000% > tol 1.000%)",
+              "mesh not watertight: boundary_edges=6 non_manifold_edges=0 degenerate_facets=0",
+              "--require-watertight was requested and the mesh is not watertight"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 9600.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 6,
+              "center_of_mass_mm": [
+                -5.625,
+                -3.75,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 8,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 6,
+              "signed_volume_mm3": 9600.0,
+              "surface_area_mm2": 5400.0,
+              "vertex_count": 8,
+              "volume_mm3": 9600.0,
+              "volume_signed_mm3": 9600.0,
+              "watertight": false,
+              "winding_consistent": false
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_box_plain_solve_faulty_open_mesh\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": [
+              "inconsistent triangle winding: orientation_conflicts=6 (each edge should be traversed once in each direction)"
+            ]
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_box_plain_solve_faulty_open_mesh/out/part.stl",
+      "task_id": "s2_box_plain",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 7200.0,
+        "area_mm2": 5400.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -1.5,
+          30.0,
+          20.0,
+          1.5
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 7200.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 7200.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.5,
+                "source": "expect",
+                "stated": 14400.0,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 5400.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.1,
+                "source": "expect",
+                "stated": 6000.0,
+                "status": "MISMATCH"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 7200 vs independent expectation 14400 (rel err 50.000% > tol 1.000%)",
+              "surface_area_mm2: measured 5400 vs independent expectation 6000 (rel err 10.000% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 7200.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -1.5,
+                30.0,
+                20.0,
+                1.5
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 7200.0,
+              "surface_area_mm2": 5400.0,
+              "vertex_count": 26,
+              "volume_mm3": 7200.0,
+              "volume_signed_mm3": 7200.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_box_plain_solve_faulty_wrong_param\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_box_plain_solve_faulty_wrong_param/out/part.stl",
+      "task_id": "s2_box_plain",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 1.0555425918405384e-13,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 13928.94996390562,
+        "area_mm2": 6031.45999187903,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          4.897146074164174e-16,
+          -3.711628628710264e-15,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 13928.94996390562,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 13928.94996390562,
+                "metric": "volume_mm3",
+                "rel_err": 4.957745321002235e-10,
+                "source": "expect",
+                "stated": 13928.949957,
+                "status": "match"
+              },
+              {
+                "computed": 6031.459991879024,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.4573982121925508e-10,
+                "source": "expect",
+                "stated": 6031.459991,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14557.016678698126,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                4.897146074164174e-16,
+                -3.711628628710264e-15,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 13928.94996390562,
+              "surface_area_mm2": 6031.459991879024,
+              "vertex_count": 528,
+              "volume_mm3": 13928.94996390562,
+              "volume_signed_mm3": 13928.94996390562,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d10_correct_k1\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 4.3145290594575085,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d10_correct_k1/out/part.stl",
+      "task_id": "s2_plate_hole_d10",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 1.0555425918405384e-13,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 13928.94996390562,
+        "area_mm2": 6031.45999187903,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          4.897146074164174e-16,
+          -3.711628628710264e-15,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 13928.94996390562,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 13928.94996390562,
+                "metric": "volume_mm3",
+                "rel_err": 4.957745321002235e-10,
+                "source": "expect",
+                "stated": 13928.949957,
+                "status": "match"
+              },
+              {
+                "computed": 6031.459991879024,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.4573982121925508e-10,
+                "source": "expect",
+                "stated": 6031.459991,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14557.016678698126,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                4.897146074164174e-16,
+                -3.711628628710264e-15,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 13928.94996390562,
+              "surface_area_mm2": 6031.459991879024,
+              "vertex_count": 528,
+              "volume_mm3": 13928.94996390562,
+              "volume_signed_mm3": 13928.94996390562,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d10_correct_k2\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 4.3145290594575085,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d10_correct_k2/out/part.stl",
+      "task_id": "s2_plate_hole_d10",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 1.0555425918405384e-13,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 13928.94996390562,
+        "area_mm2": 6031.45999187903,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          4.897146074164174e-16,
+          -3.711628628710264e-15,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 13928.94996390562,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 13928.94996390562,
+                "metric": "volume_mm3",
+                "rel_err": 4.957745321002235e-10,
+                "source": "expect",
+                "stated": 13928.949957,
+                "status": "match"
+              },
+              {
+                "computed": 6031.459991879024,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.4573982121925508e-10,
+                "source": "expect",
+                "stated": 6031.459991,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14557.016678698126,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                4.897146074164174e-16,
+                -3.711628628710264e-15,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 13928.94996390562,
+              "surface_area_mm2": 6031.459991879024,
+              "vertex_count": 528,
+              "volume_mm3": 13928.94996390562,
+              "volume_signed_mm3": 13928.94996390562,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d10_correct_k3\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 4.3145290594575085,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d10_correct_k3/out/part.stl",
+      "task_id": "s2_plate_hole_d10",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 1.0555425918405384e-13,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 13928.94996390562,
+        "area_mm2": 6031.45999187903,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          4.897146074164174e-16,
+          -3.711628628710264e-15,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 13928.94996390562,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 13928.94996390562,
+                "metric": "volume_mm3",
+                "rel_err": 4.957745321002235e-10,
+                "source": "expect",
+                "stated": 13928.949957,
+                "status": "match"
+              },
+              {
+                "computed": 6031.459991879024,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.4573982121925508e-10,
+                "source": "expect",
+                "stated": 6031.459991,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14557.016678698126,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                4.897146074164174e-16,
+                -3.711628628710264e-15,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 13928.94996390562,
+              "surface_area_mm2": 6031.459991879024,
+              "vertex_count": 528,
+              "volume_mm3": 13928.94996390562,
+              "volume_signed_mm3": 13928.94996390562,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d10_no_sidecar\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 4.3145290594575085,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d10_no_sidecar/out/part.stl",
+      "task_id": "s2_plate_hole_d10",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 14400.0,
+        "area_mm2": 6000.0,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 14400.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 14400.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.03381805839307168,
+                "source": "expect",
+                "stated": 13928.949957,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 6000.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.005215982705173136,
+                "source": "expect",
+                "stated": 6031.459991,
+                "status": "match"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 14400 vs independent expectation 13928.9 (rel err 3.382% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14400.0,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 14400.0,
+              "surface_area_mm2": 6000.0,
+              "vertex_count": 26,
+              "volume_mm3": 14400.0,
+              "volume_signed_mm3": 14400.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d10_solve_faulty_no_cut\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d10_solve_faulty_no_cut/out/part.stl",
+      "task_id": "s2_plate_hole_d10",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 1.2149939058727116e-13,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 13885.962489472859,
+        "area_mm2": 5988.472517446271,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 8,
+        "com_mm": [
+          0.04754064493509881,
+          0.0011677643686087305,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1052,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 13885.962489472859,
+        "vertex_count": 528,
+        "watertight": false
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52684,
+            "comparisons": [
+              {
+                "computed": 13885.962489472862,
+                "metric": "volume_mm3",
+                "rel_err": 0.003086195848204274,
+                "source": "expect",
+                "stated": 13928.949957,
+                "status": "match"
+              },
+              {
+                "computed": 5988.472517446264,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.007127208605856768,
+                "source": "expect",
+                "stated": 6031.459991,
+                "status": "match"
+              }
+            ],
+            "defects": [
+              "mesh not watertight: boundary_edges=8 non_manifold_edges=0 degenerate_facets=0",
+              "--require-watertight was requested and the mesh is not watertight"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14514.029204265365,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 8,
+              "center_of_mass_mm": [
+                0.0475406449350988,
+                0.00116776436860873,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1052,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 8,
+              "signed_volume_mm3": 13885.962489472862,
+              "surface_area_mm2": 5988.472517446264,
+              "vertex_count": 528,
+              "volume_mm3": 13885.962489472862,
+              "volume_signed_mm3": 13885.962489472862,
+              "watertight": false,
+              "winding_consistent": false
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d10_solve_faulty_open_mesh\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": [
+              "inconsistent triangle winding: orientation_conflicts=8 (each edge should be traversed once in each direction)"
+            ]
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 4.3273077789311,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d10_solve_faulty_open_mesh/out/part.stl",
+      "task_id": "s2_plate_hole_d10",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 2.619896755338144e-14
+    },
+    {
+      "area_rel_diff_pct": 1.5020595874352635e-13,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 14282.237490976426,
+        "area_mm2": 6054.984165614034,
+        "bbox_mm": [
+          -30.0,
+          -20.0,
+          -3.0,
+          30.0,
+          20.0,
+          3.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          -1.5920031828828476e-16,
+          4.0635881243084685e-15,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 14282.237490976426,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 14282.237490976404,
+                "metric": "volume_mm3",
+                "rel_err": 0.025363543918747327,
+                "source": "expect",
+                "stated": 13928.949957,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 6054.984165614043,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.003900245487683889,
+                "source": "expect",
+                "stated": 6031.459991,
+                "status": "match"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 14282.2 vs independent expectation 13928.9 (rel err 2.536% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 14439.254169674532,
+              "bbox_mm": [
+                -30.0,
+                -20.0,
+                -3.0,
+                30.0,
+                20.0,
+                3.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                -1.59200318288285e-16,
+                4.063588124308475e-15,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 14282.237490976404,
+              "surface_area_mm2": 6054.984165614043,
+              "vertex_count": 528,
+              "volume_mm3": 14282.237490976404,
+              "volume_signed_mm3": 14282.237490976404,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d10_solve_faulty_wrong_param\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 1.0874292872264433,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d10_solve_faulty_wrong_param/out/part.stl",
+      "task_id": "s2_plate_hole_d10",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 1.5283230555675362e-13
+    },
+    {
+      "area_rel_diff_pct": 5.481892290420554e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 29487.71344294653,
+        "area_mm2": 9954.533802448954,
+        "bbox_mm": [
+          -40.0,
+          -25.0,
+          -4.0,
+          40.0,
+          25.0,
+          4.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          -1.0223721257531313,
+          0.42598838441056525,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 29487.71344294653,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 29487.713442946482,
+                "metric": "volume_mm3",
+                "rel_err": 9.992238683991163e-11,
+                "source": "expect",
+                "stated": 29487.71344,
+                "status": "match"
+              },
+              {
+                "computed": 9954.533802448948,
+                "metric": "surface_area_mm2",
+                "rel_err": 4.509989333480993e-11,
+                "source": "expect",
+                "stated": 9954.533802,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 32984.36793993537,
+              "bbox_mm": [
+                -40.0,
+                -25.0,
+                -4.0,
+                40.0,
+                25.0,
+                4.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                -1.0223721257531329,
+                0.4259883844105659,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 29487.713442946482,
+              "surface_area_mm2": 9954.533802448948,
+              "vertex_count": 528,
+              "volume_mm3": 29487.713442946482,
+              "volume_signed_mm3": 29487.713442946482,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d20_offcenter_correct_k1\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.60094437266847,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d20_offcenter_correct_k1/out/part.stl",
+      "task_id": "s2_plate_hole_d20_offcenter",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 1.603845092421197e-13
+    },
+    {
+      "area_rel_diff_pct": 5.481892290420554e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 29487.71344294653,
+        "area_mm2": 9954.533802448954,
+        "bbox_mm": [
+          -40.0,
+          -25.0,
+          -4.0,
+          40.0,
+          25.0,
+          4.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          -1.0223721257531313,
+          0.42598838441056525,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 29487.71344294653,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 29487.713442946482,
+                "metric": "volume_mm3",
+                "rel_err": 9.992238683991163e-11,
+                "source": "expect",
+                "stated": 29487.71344,
+                "status": "match"
+              },
+              {
+                "computed": 9954.533802448948,
+                "metric": "surface_area_mm2",
+                "rel_err": 4.509989333480993e-11,
+                "source": "expect",
+                "stated": 9954.533802,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 32984.36793993537,
+              "bbox_mm": [
+                -40.0,
+                -25.0,
+                -4.0,
+                40.0,
+                25.0,
+                4.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                -1.0223721257531329,
+                0.4259883844105659,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 29487.713442946482,
+              "surface_area_mm2": 9954.533802448948,
+              "vertex_count": 528,
+              "volume_mm3": 29487.713442946482,
+              "volume_signed_mm3": 29487.713442946482,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d20_offcenter_correct_k2\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.60094437266847,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d20_offcenter_correct_k2/out/part.stl",
+      "task_id": "s2_plate_hole_d20_offcenter",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 1.603845092421197e-13
+    },
+    {
+      "area_rel_diff_pct": 5.481892290420554e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 29487.71344294653,
+        "area_mm2": 9954.533802448954,
+        "bbox_mm": [
+          -40.0,
+          -25.0,
+          -4.0,
+          40.0,
+          25.0,
+          4.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          -1.0223721257531313,
+          0.42598838441056525,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 29487.71344294653,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 29487.713442946482,
+                "metric": "volume_mm3",
+                "rel_err": 9.992238683991163e-11,
+                "source": "expect",
+                "stated": 29487.71344,
+                "status": "match"
+              },
+              {
+                "computed": 9954.533802448948,
+                "metric": "surface_area_mm2",
+                "rel_err": 4.509989333480993e-11,
+                "source": "expect",
+                "stated": 9954.533802,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 32984.36793993537,
+              "bbox_mm": [
+                -40.0,
+                -25.0,
+                -4.0,
+                40.0,
+                25.0,
+                4.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                -1.0223721257531329,
+                0.4259883844105659,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 29487.713442946482,
+              "surface_area_mm2": 9954.533802448948,
+              "vertex_count": 528,
+              "volume_mm3": 29487.713442946482,
+              "volume_signed_mm3": 29487.713442946482,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d20_offcenter_correct_k3\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.60094437266847,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d20_offcenter_correct_k3/out/part.stl",
+      "task_id": "s2_plate_hole_d20_offcenter",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 1.603845092421197e-13
+    },
+    {
+      "area_rel_diff_pct": 5.481892290420554e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 29487.71344294653,
+        "area_mm2": 9954.533802448954,
+        "bbox_mm": [
+          -40.0,
+          -25.0,
+          -4.0,
+          40.0,
+          25.0,
+          4.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          -1.0223721257531313,
+          0.42598838441056525,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 29487.71344294653,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 29487.713442946482,
+                "metric": "volume_mm3",
+                "rel_err": 9.992238683991163e-11,
+                "source": "expect",
+                "stated": 29487.71344,
+                "status": "match"
+              },
+              {
+                "computed": 9954.533802448948,
+                "metric": "surface_area_mm2",
+                "rel_err": 4.509989333480993e-11,
+                "source": "expect",
+                "stated": 9954.533802,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 32984.36793993537,
+              "bbox_mm": [
+                -40.0,
+                -25.0,
+                -4.0,
+                40.0,
+                25.0,
+                4.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                -1.0223721257531329,
+                0.4259883844105659,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 29487.713442946482,
+              "surface_area_mm2": 9954.533802448948,
+              "vertex_count": 528,
+              "volume_mm3": 29487.713442946482,
+              "volume_signed_mm3": 29487.713442946482,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d20_offcenter_no_sidecar\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.60094437266847,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d20_offcenter_no_sidecar/out/part.stl",
+      "task_id": "s2_plate_hole_d20_offcenter",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 1.603845092421197e-13
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 32000.000000000022,
+        "area_mm2": 10080.0,
+        "bbox_mm": [
+          -40.0,
+          -25.0,
+          -4.0,
+          40.0,
+          25.0,
+          4.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          1.7763568394002493e-17
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 32000.000000000022,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 31999.999999999996,
+                "metric": "volume_mm3",
+                "rel_err": 0.08519774058140728,
+                "source": "expect",
+                "stated": 29487.71344,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 10080.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.012603925055213759,
+                "source": "expect",
+                "stated": 9954.533802,
+                "status": "MISMATCH"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 32000 vs independent expectation 29487.7 (rel err 8.520% > tol 1.000%)",
+              "surface_area_mm2: measured 10080 vs independent expectation 9954.53 (rel err 1.260% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 31999.999999999996,
+              "bbox_mm": [
+                -40.0,
+                -25.0,
+                -4.0,
+                40.0,
+                25.0,
+                4.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                1.7763568394002508e-17
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 31999.999999999996,
+              "surface_area_mm2": 10080.0,
+              "vertex_count": 26,
+              "volume_mm3": 31999.999999999996,
+              "volume_signed_mm3": 31999.999999999996,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d20_offcenter_solve_faulty_no_cut\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 7.958078640513123e-14,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d20_offcenter_solve_faulty_no_cut/out/part.stl",
+      "task_id": "s2_plate_hole_d20_offcenter",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 7.958078640513123e-14
+    },
+    {
+      "area_rel_diff_pct": 1.8510869641059017e-14,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 29317.13710979867,
+        "area_mm2": 9826.601552588058,
+        "bbox_mm": [
+          -40.0,
+          -25.0,
+          -4.0,
+          40.0,
+          25.0,
+          4.0
+        ],
+        "boundary_edges": 8,
+        "com_mm": [
+          -0.9247222656173486,
+          0.45411660619295674,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1052,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 29317.13710979867,
+        "vertex_count": 528,
+        "watertight": false
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52684,
+            "comparisons": [
+              {
+                "computed": 29317.137109798627,
+                "metric": "volume_mm3",
+                "rel_err": 0.0057846577540999365,
+                "source": "expect",
+                "stated": 29487.71344,
+                "status": "match"
+              },
+              {
+                "computed": 9826.601552588056,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.01285165653726957,
+                "source": "expect",
+                "stated": 9954.533802,
+                "status": "MISMATCH"
+              }
+            ],
+            "defects": [
+              "surface_area_mm2: measured 9826.6 vs independent expectation 9954.53 (rel err 1.285% > tol 1.000%)",
+              "mesh not watertight: boundary_edges=8 non_manifold_edges=0 degenerate_facets=0",
+              "--require-watertight was requested and the mesh is not watertight"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 32813.79160678752,
+              "bbox_mm": [
+                -40.0,
+                -25.0,
+                -4.0,
+                40.0,
+                25.0,
+                4.0
+              ],
+              "boundary_edges": 8,
+              "center_of_mass_mm": [
+                -0.9247222656173499,
+                0.4541166061929574,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1052,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 8,
+              "signed_volume_mm3": 29317.137109798627,
+              "surface_area_mm2": 9826.601552588056,
+              "vertex_count": 528,
+              "volume_mm3": 29317.137109798627,
+              "volume_signed_mm3": 29317.137109798627,
+              "watertight": false,
+              "winding_consistent": false
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d20_offcenter_solve_faulty_open_mesh\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": [
+              "inconsistent triangle winding: orientation_conflicts=8 (each edge should be traversed once in each direction)"
+            ]
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.656051391103391,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d20_offcenter_solve_faulty_open_mesh/out/part.stl",
+      "task_id": "s2_plate_hole_d20_offcenter",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 1.489086247460007e-13
+    },
+    {
+      "area_rel_diff_pct": 1.0726981428547679e-13,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 31371.928353241616,
+        "area_mm2": 10174.284810664376,
+        "bbox_mm": [
+          -40.0,
+          -25.0,
+          -4.0,
+          40.0,
+          25.0,
+          4.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          -0.24024206946768356,
+          0.1001008619584063,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 31371.928353241616,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 31371.928353241594,
+                "metric": "volume_mm3",
+                "rel_err": 0.06389830520686159,
+                "source": "expect",
+                "stated": 29487.71344,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 10174.284810664365,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.022075469633767702,
+                "source": "expect",
+                "stated": 9954.533802,
+                "status": "MISMATCH"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 31371.9 vs independent expectation 29487.7 (rel err 6.390% > tol 1.000%)",
+              "surface_area_mm2: measured 10174.3 vs independent expectation 9954.53 (rel err 2.208% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 32535.87543910626,
+              "bbox_mm": [
+                -40.0,
+                -25.0,
+                -4.0,
+                40.0,
+                25.0,
+                4.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                -0.24024206946768373,
+                0.10010086195840637,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 31371.928353241594,
+              "surface_area_mm2": 10174.284810664365,
+              "vertex_count": 528,
+              "volume_mm3": 31371.928353241594,
+              "volume_signed_mm3": 31371.928353241594,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_hole_d20_offcenter_solve_faulty_wrong_param\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 3.577426671807477,
+      "stl": "runs/_work/track_b_ws/s2_plate_hole_d20_offcenter_solve_faulty_wrong_param/out/part.stl",
+      "task_id": "s2_plate_hole_d20_offcenter",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 6.957772119320441e-14
+    },
+    {
+      "area_rel_diff_pct": 8.375644663045523e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 27588.21432822287,
+        "area_mm2": 7601.161664009204,
+        "bbox_mm": [
+          -25.0,
+          -25.0,
+          -6.0,
+          25.0,
+          25.0,
+          6.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.5245241747952258,
+          -0.3496821707688148,
+          1.030211998945088e-18
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 27588.21432822287,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 27588.21432822285,
+                "metric": "volume_mm3",
+                "rel_err": 8.256115656051202e-10,
+                "source": "expect",
+                "stated": 27588.214351,
+                "status": "match"
+              },
+              {
+                "computed": 7601.161664009211,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.3034704692025514e-10,
+                "source": "expect",
+                "stated": 7601.161665,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 30803.928557259052,
+              "bbox_mm": [
+                -25.0,
+                -25.0,
+                -6.0,
+                25.0,
+                25.0,
+                6.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.5245241747952262,
+                -0.3496821707688151,
+                1.030211998945089e-18
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 27588.21432822285,
+              "surface_area_mm2": 7601.161664009211,
+              "vertex_count": 528,
+              "volume_mm3": 27588.21432822285,
+              "volume_signed_mm3": 27588.21432822285,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_thick_d16_correct_k1\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.439299075307025,
+      "stl": "runs/_work/track_b_ws/s2_plate_thick_d16_correct_k1/out/part.stl",
+      "task_id": "s2_plate_thick_d16",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 7.912028151898283e-14
+    },
+    {
+      "area_rel_diff_pct": 8.375644663045523e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 27588.21432822287,
+        "area_mm2": 7601.161664009204,
+        "bbox_mm": [
+          -25.0,
+          -25.0,
+          -6.0,
+          25.0,
+          25.0,
+          6.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.5245241747952258,
+          -0.3496821707688148,
+          1.030211998945088e-18
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 27588.21432822287,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 27588.21432822285,
+                "metric": "volume_mm3",
+                "rel_err": 8.256115656051202e-10,
+                "source": "expect",
+                "stated": 27588.214351,
+                "status": "match"
+              },
+              {
+                "computed": 7601.161664009211,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.3034704692025514e-10,
+                "source": "expect",
+                "stated": 7601.161665,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 30803.928557259052,
+              "bbox_mm": [
+                -25.0,
+                -25.0,
+                -6.0,
+                25.0,
+                25.0,
+                6.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.5245241747952262,
+                -0.3496821707688151,
+                1.030211998945089e-18
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 27588.21432822285,
+              "surface_area_mm2": 7601.161664009211,
+              "vertex_count": 528,
+              "volume_mm3": 27588.21432822285,
+              "volume_signed_mm3": 27588.21432822285,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_thick_d16_correct_k2\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.439299075307025,
+      "stl": "runs/_work/track_b_ws/s2_plate_thick_d16_correct_k2/out/part.stl",
+      "task_id": "s2_plate_thick_d16",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 7.912028151898283e-14
+    },
+    {
+      "area_rel_diff_pct": 8.375644663045523e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 27588.21432822287,
+        "area_mm2": 7601.161664009204,
+        "bbox_mm": [
+          -25.0,
+          -25.0,
+          -6.0,
+          25.0,
+          25.0,
+          6.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.5245241747952258,
+          -0.3496821707688148,
+          1.030211998945088e-18
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 27588.21432822287,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 27588.21432822285,
+                "metric": "volume_mm3",
+                "rel_err": 8.256115656051202e-10,
+                "source": "expect",
+                "stated": 27588.214351,
+                "status": "match"
+              },
+              {
+                "computed": 7601.161664009211,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.3034704692025514e-10,
+                "source": "expect",
+                "stated": 7601.161665,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 30803.928557259052,
+              "bbox_mm": [
+                -25.0,
+                -25.0,
+                -6.0,
+                25.0,
+                25.0,
+                6.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.5245241747952262,
+                -0.3496821707688151,
+                1.030211998945089e-18
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 27588.21432822285,
+              "surface_area_mm2": 7601.161664009211,
+              "vertex_count": 528,
+              "volume_mm3": 27588.21432822285,
+              "volume_signed_mm3": 27588.21432822285,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_thick_d16_correct_k3\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.439299075307025,
+      "stl": "runs/_work/track_b_ws/s2_plate_thick_d16_correct_k3/out/part.stl",
+      "task_id": "s2_plate_thick_d16",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 7.912028151898283e-14
+    },
+    {
+      "area_rel_diff_pct": 8.375644663045523e-14,
+      "ark_geometry_exit_code": 0,
+      "ark_measurement": {
+        "abs_volume_mm3": 27588.21432822287,
+        "area_mm2": 7601.161664009204,
+        "bbox_mm": [
+          -25.0,
+          -25.0,
+          -6.0,
+          25.0,
+          25.0,
+          6.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.5245241747952258,
+          -0.3496821707688148,
+          1.030211998945088e-18
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 27588.21432822287,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "PASS",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 0,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 27588.21432822285,
+                "metric": "volume_mm3",
+                "rel_err": 8.256115656051202e-10,
+                "source": "expect",
+                "stated": 27588.214351,
+                "status": "match"
+              },
+              {
+                "computed": 7601.161664009211,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.3034704692025514e-10,
+                "source": "expect",
+                "stated": 7601.161665,
+                "status": "match"
+              }
+            ],
+            "defects": [],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 30803.928557259052,
+              "bbox_mm": [
+                -25.0,
+                -25.0,
+                -6.0,
+                25.0,
+                25.0,
+                6.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.5245241747952262,
+                -0.3496821707688151,
+                1.030211998945089e-18
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 27588.21432822285,
+              "surface_area_mm2": 7601.161664009211,
+              "vertex_count": 528,
+              "volume_mm3": 27588.21432822285,
+              "volume_signed_mm3": 27588.21432822285,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_thick_d16_no_sidecar\\out\\part.stl",
+            "unverified": [],
+            "verdict": "PASS",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "PASS",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.439299075307025,
+      "stl": "runs/_work/track_b_ws/s2_plate_thick_d16_no_sidecar/out/part.stl",
+      "task_id": "s2_plate_thick_d16",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 7.912028151898283e-14
+    },
+    {
+      "area_rel_diff_pct": 0.0,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 30000.0,
+        "area_mm2": 7400.0,
+        "bbox_mm": [
+          -25.0,
+          -25.0,
+          -6.0,
+          25.0,
+          25.0,
+          6.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 48,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 30000.0,
+        "vertex_count": 26,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 2484,
+            "comparisons": [
+              {
+                "computed": 30000.0,
+                "metric": "volume_mm3",
+                "rel_err": 0.08742086814011507,
+                "source": "expect",
+                "stated": 27588.214351,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 7400.0,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.026464595000822107,
+                "source": "expect",
+                "stated": 7601.161665,
+                "status": "MISMATCH"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 30000 vs independent expectation 27588.2 (rel err 8.742% > tol 1.000%)",
+              "surface_area_mm2: measured 7400 vs independent expectation 7601.16 (rel err 2.646% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 30000.0,
+              "bbox_mm": [
+                -25.0,
+                -25.0,
+                -6.0,
+                25.0,
+                25.0,
+                6.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 48,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 30000.0,
+              "surface_area_mm2": 7400.0,
+              "vertex_count": 26,
+              "volume_mm3": 30000.0,
+              "volume_signed_mm3": 30000.0,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_thick_d16_solve_faulty_no_cut\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 0.0,
+      "stl": "runs/_work/track_b_ws/s2_plate_thick_d16_solve_faulty_no_cut/out/part.stl",
+      "task_id": "s2_plate_thick_d16",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    },
+    {
+      "area_rel_diff_pct": 8.391757091924885e-14,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 27559.02540500446,
+        "area_mm2": 7586.567202399999,
+        "bbox_mm": [
+          -25.0,
+          -25.0,
+          -6.0,
+          25.0,
+          25.0,
+          6.0
+        ],
+        "boundary_edges": 8,
+        "com_mm": [
+          0.541161700608752,
+          -0.35295199078086864,
+          1.0313031398143308e-18
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1052,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 27559.02540500446,
+        "vertex_count": 528,
+        "watertight": false
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52684,
+            "comparisons": [
+              {
+                "computed": 27559.02540500444,
+                "metric": "volume_mm3",
+                "rel_err": 0.001058022299819562,
+                "source": "expect",
+                "stated": 27588.214351,
+                "status": "match"
+              },
+              {
+                "computed": 7586.567202400005,
+                "metric": "surface_area_mm2",
+                "rel_err": 0.0019200305483825788,
+                "source": "expect",
+                "stated": 7601.161665,
+                "status": "match"
+              }
+            ],
+            "defects": [
+              "mesh not watertight: boundary_edges=8 non_manifold_edges=0 degenerate_facets=0",
+              "--require-watertight was requested and the mesh is not watertight"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 30774.73963404064,
+              "bbox_mm": [
+                -25.0,
+                -25.0,
+                -6.0,
+                25.0,
+                25.0,
+                6.0
+              ],
+              "boundary_edges": 8,
+              "center_of_mass_mm": [
+                0.5411617006087525,
+                -0.3529519907808689,
+                1.0313031398143316e-18
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1052,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 8,
+              "signed_volume_mm3": 27559.02540500444,
+              "surface_area_mm2": 7586.567202400005,
+              "vertex_count": 528,
+              "volume_mm3": 27559.02540500444,
+              "volume_signed_mm3": 27559.02540500444,
+              "watertight": false,
+              "winding_consistent": false
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_thick_d16_solve_faulty_open_mesh\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": [
+              "inconsistent triangle winding: orientation_conflicts=8 (each edge should be traversed once in each direction)"
+            ]
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 10.449200439308367,
+      "stl": "runs/_work/track_b_ws/s2_plate_thick_d16_solve_faulty_open_mesh/out/part.stl",
+      "task_id": "s2_plate_thick_d16",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 7.920408113774066e-14
+    },
+    {
+      "area_rel_diff_pct": 2.393069592211755e-14,
+      "ark_geometry_exit_code": 1,
+      "ark_measurement": {
+        "abs_volume_mm3": 29397.05358520984,
+        "area_mm2": 7601.071901401268,
+        "bbox_mm": [
+          -25.0,
+          -25.0,
+          -6.0,
+          25.0,
+          25.0,
+          6.0
+        ],
+        "boundary_edges": 0,
+        "com_mm": [
+          0.12306250030366982,
+          -0.08204159456447009,
+          1.9336434073585833e-18
+        ],
+        "degenerate_facets": 0,
+        "facet_count": 1056,
+        "kind": "stl",
+        "non_manifold_edges": 0,
+        "orientation_conflicts": 0,
+        "signed_volume_mm3": 29397.05358520984,
+        "vertex_count": 528,
+        "watertight": true
+      },
+      "ark_verdict": "FAIL",
+      "binary_pass_fail_agreement": true,
+      "exact_code_agreement": true,
+      "gate_exit_code": 1,
+      "gate_report": {
+        "artifacts": [
+          {
+            "bytes": 52884,
+            "comparisons": [
+              {
+                "computed": 29397.05358520984,
+                "metric": "volume_mm3",
+                "rel_err": 0.06556565101301222,
+                "source": "expect",
+                "stated": 27588.214351,
+                "status": "MISMATCH"
+              },
+              {
+                "computed": 7601.07190140127,
+                "metric": "surface_area_mm2",
+                "rel_err": 1.1809194789623674e-05,
+                "source": "expect",
+                "stated": 7601.161665,
+                "status": "match"
+              }
+            ],
+            "defects": [
+              "volume_mm3: measured 29397.1 vs independent expectation 27588.2 (rel err 6.557% > tol 1.000%)"
+            ],
+            "kind": "mesh",
+            "measured": {
+              "abs_volume_mm3": 30333.485789803795,
+              "bbox_mm": [
+                -25.0,
+                -25.0,
+                -6.0,
+                25.0,
+                25.0,
+                6.0
+              ],
+              "boundary_edges": 0,
+              "center_of_mass_mm": [
+                0.12306250030366982,
+                -0.08204159456447009,
+                1.9336434073585833e-18
+              ],
+              "degenerate_facets": 0,
+              "facet_count": 1056,
+              "kind": "stl-binary",
+              "non_manifold_edges": 0,
+              "orientation_conflicts": 0,
+              "signed_volume_mm3": 29397.05358520984,
+              "surface_area_mm2": 7601.07190140127,
+              "vertex_count": 528,
+              "volume_mm3": 29397.05358520984,
+              "volume_signed_mm3": 29397.05358520984,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "path": "<LOCAL_ROOT>\\runs\\_work\\track_b_ws\\s2_plate_thick_d16_solve_faulty_wrong_param\\out\\part.stl",
+            "unverified": [],
+            "verdict": "FAIL",
+            "warnings": []
+          }
+        ],
+        "intent": null,
+        "label": "cad-delivery-gate",
+        "overall": "FAIL",
+        "rule": "PASS requires an independent expectation to match; tool self-report alone is UNVERIFIED",
+        "tolerances": {
+          "absolute": 1e-06,
+          "relative": 0.01
+        },
+        "tool": "cad-delivery-gate"
+      },
+      "matched_with_expect": true,
+      "raw_meshprobe_unsigned_sum_volume_rel_diff_pct": 3.0871236200249847,
+      "stl": "runs/_work/track_b_ws/s2_plate_thick_d16_solve_faulty_wrong_param/out/part.stl",
+      "task_id": "s2_plate_thick_d16",
+      "topology_mismatches": [],
+      "volume_rel_diff_pct": 0.0
+    }
+  ],
+  "exact_code_agreement": 28,
+  "exact_code_agreement_rate": 1.0,
+  "matched_with_expect": 28,
+  "max_area_rel_diff_pct": 1.5020595874352635e-13,
+  "max_raw_meshprobe_unsigned_sum_volume_diff_pct": 10.656051391103391,
+  "max_volume_rel_diff_pct": 1.603845092421197e-13,
+  "status": "OK",
+  "stl_files_checked": 28,
+  "topology_mismatch_count": 0,
+  "unreadable_stl_count": 0,
+  "volume_comparison_basis": "ARK abs_volume_mm3 vs delivery_gate.py --json-out measured.volume_mm3 (= abs(signed_volume_mm3)). Raw mesh_probe.abs_volume_mm3 uses unsigned per-tetra sum before normalization and is reported separately."
+}

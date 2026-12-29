@@ -1,0 +1,349 @@
+{
+  "exports": {
+    "all": {
+      "counts": {
+        "benchmark_tasks": 12,
+        "dpo_pairs": 12,
+        "dpo_skipped_instruction_mismatch": 0,
+        "dropped_orphan_results_total": 0,
+        "fail": 36,
+        "pass": 36,
+        "redactions_applied_total": 0,
+        "repaired_interrupted_steps_total": 0,
+        "schema_invalid_skipped": 0,
+        "sft_records": 36,
+        "sft_skipped_invalid": 0,
+        "trajectories_scanned": 84,
+        "unverified": 12
+      },
+      "exit_code": 0,
+      "supports_tasks_root": true
+    },
+    "s1_transcript_repair": {
+      "counts": {
+        "benchmark_tasks": 4,
+        "dpo_pairs": 4,
+        "dpo_skipped_instruction_mismatch": 0,
+        "dropped_orphan_results_total": 0,
+        "fail": 12,
+        "pass": 12,
+        "redactions_applied_total": 0,
+        "repaired_interrupted_steps_total": 0,
+        "schema_invalid_skipped": 0,
+        "sft_records": 12,
+        "sft_skipped_invalid": 0,
+        "trajectories_scanned": 28,
+        "unverified": 4
+      },
+      "exit_code": 0,
+      "supports_tasks_root": true
+    },
+    "s2_cad_delivery": {
+      "counts": {
+        "benchmark_tasks": 4,
+        "dpo_pairs": 4,
+        "dpo_skipped_instruction_mismatch": 0,
+        "dropped_orphan_results_total": 0,
+        "fail": 12,
+        "pass": 12,
+        "redactions_applied_total": 0,
+        "repaired_interrupted_steps_total": 0,
+        "schema_invalid_skipped": 0,
+        "sft_records": 12,
+        "sft_skipped_invalid": 0,
+        "trajectories_scanned": 28,
+        "unverified": 4
+      },
+      "exit_code": 0,
+      "supports_tasks_root": true
+    },
+    "s3_rs_vegetation": {
+      "counts": {
+        "benchmark_tasks": 4,
+        "dpo_pairs": 4,
+        "dpo_skipped_instruction_mismatch": 0,
+        "dropped_orphan_results_total": 0,
+        "fail": 12,
+        "pass": 12,
+        "redactions_applied_total": 0,
+        "repaired_interrupted_steps_total": 0,
+        "schema_invalid_skipped": 0,
+        "sft_records": 12,
+        "sft_skipped_invalid": 0,
+        "trajectories_scanned": 28,
+        "unverified": 4
+      },
+      "exit_code": 0,
+      "supports_tasks_root": true
+    }
+  },
+  "overall": {
+    "cli_errors": {
+      "count": 0,
+      "items": []
+    },
+    "correct_pass": 36,
+    "correct_pass_rate": 1.0,
+    "correct_runs": 36,
+    "cost": {
+      "api_calls": 0,
+      "api_cost_cny": 0.0,
+      "cost_note": "deterministic local reference policies; only local CPU wall time spent"
+    },
+    "faulty_fail": 36,
+    "faulty_interception_rate": 1.0,
+    "faulty_runs": 36,
+    "faulty_undetected": [],
+    "no_sidecar_runs": 12,
+    "no_sidecar_unverified": 12,
+    "no_sidecar_unverified_rate": 1.0,
+    "reproducibility": {
+      "run_state_match_rate": 1.0,
+      "task_reproducibility_rate": 1.0,
+      "tasks_identical_workspace_hash_and_verdict_across_K": 12,
+      "tasks_total": 12,
+      "total_correct_runs_matching_first_hash_and_verdict": 36
+    },
+    "timing_ms": {
+      "pipeline_mean": 445.07550952420434,
+      "record_mean": 207.50268809526807,
+      "record_p50": 207.17975000297884,
+      "reset_mean": 94.11195714294861,
+      "reset_p50": 93.3237499993993,
+      "verify_mean": 143.46086428598764,
+      "verify_p50": 155.721650000487
+    }
+  },
+  "per_scenario": {
+    "s1_transcript_repair": {
+      "correct_pass": 12,
+      "correct_pass_rate": 1.0,
+      "correct_runs": 12,
+      "faulty_fail": 12,
+      "faulty_interception_rate": 1.0,
+      "faulty_runs": 12,
+      "faulty_undetected": [],
+      "no_sidecar_runs": 4,
+      "no_sidecar_unverified": 4,
+      "no_sidecar_unverified_rate": 1.0
+    },
+    "s2_cad_delivery": {
+      "correct_pass": 12,
+      "correct_pass_rate": 1.0,
+      "correct_runs": 12,
+      "faulty_fail": 12,
+      "faulty_interception_rate": 1.0,
+      "faulty_runs": 12,
+      "faulty_undetected": [],
+      "no_sidecar_runs": 4,
+      "no_sidecar_unverified": 4,
+      "no_sidecar_unverified_rate": 1.0
+    },
+    "s3_rs_vegetation": {
+      "correct_pass": 12,
+      "correct_pass_rate": 1.0,
+      "correct_runs": 12,
+      "faulty_fail": 12,
+      "faulty_interception_rate": 1.0,
+      "faulty_runs": 12,
+      "faulty_undetected": [],
+      "no_sidecar_runs": 4,
+      "no_sidecar_unverified": 4,
+      "no_sidecar_unverified_rate": 1.0
+    }
+  },
+  "per_task": [
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_drop_orphans": "FAIL",
+        "solve_faulty_no_rebase": "FAIL",
+        "solve_faulty_partial_redact": "FAIL"
+      },
+      "mean_pipeline_ms": 451.6982714288003,
+      "scenario": "s1_transcript_repair",
+      "task_id": "s1_synthetic_repair_01"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_drop_orphans": "FAIL",
+        "solve_faulty_no_rebase": "FAIL",
+        "solve_faulty_partial_redact": "FAIL"
+      },
+      "mean_pipeline_ms": 426.3247571413688,
+      "scenario": "s1_transcript_repair",
+      "task_id": "s1_synthetic_repair_02"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_drop_orphans": "FAIL",
+        "solve_faulty_no_rebase": "FAIL",
+        "solve_faulty_partial_redact": "FAIL"
+      },
+      "mean_pipeline_ms": 432.6640285726171,
+      "scenario": "s1_transcript_repair",
+      "task_id": "s1_synthetic_repair_03"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_drop_orphans": "FAIL",
+        "solve_faulty_no_rebase": "FAIL",
+        "solve_faulty_partial_redact": "FAIL"
+      },
+      "mean_pipeline_ms": 426.9745000014414,
+      "scenario": "s1_transcript_repair",
+      "task_id": "s1_synthetic_repair_04"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_no_cut": "FAIL",
+        "solve_faulty_open_mesh": "FAIL",
+        "solve_faulty_wrong_param": "FAIL"
+      },
+      "mean_pipeline_ms": 361.43514285608296,
+      "scenario": "s2_cad_delivery",
+      "task_id": "s2_box_plain"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_no_cut": "FAIL",
+        "solve_faulty_open_mesh": "FAIL",
+        "solve_faulty_wrong_param": "FAIL"
+      },
+      "mean_pipeline_ms": 427.4394428596549,
+      "scenario": "s2_cad_delivery",
+      "task_id": "s2_plate_hole_d10"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_no_cut": "FAIL",
+        "solve_faulty_open_mesh": "FAIL",
+        "solve_faulty_wrong_param": "FAIL"
+      },
+      "mean_pipeline_ms": 432.14868571418003,
+      "scenario": "s2_cad_delivery",
+      "task_id": "s2_plate_hole_d20_offcenter"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_no_cut": "FAIL",
+        "solve_faulty_open_mesh": "FAIL",
+        "solve_faulty_wrong_param": "FAIL"
+      },
+      "mean_pipeline_ms": 445.7228000028408,
+      "scenario": "s2_cad_delivery",
+      "task_id": "s2_plate_thick_d16"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_nodata_included": "FAIL",
+        "solve_faulty_report_mismatch": "FAIL",
+        "solve_faulty_swap_bands": "FAIL"
+      },
+      "mean_pipeline_ms": 492.140371428312,
+      "scenario": "s3_rs_vegetation",
+      "task_id": "s3_vegetation_01"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_nodata_included": "FAIL",
+        "solve_faulty_report_mismatch": "FAIL",
+        "solve_faulty_swap_bands": "FAIL"
+      },
+      "mean_pipeline_ms": 497.95645714038983,
+      "scenario": "s3_rs_vegetation",
+      "task_id": "s3_vegetation_02"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_nodata_included": "FAIL",
+        "solve_faulty_report_mismatch": "FAIL",
+        "solve_faulty_swap_bands": "FAIL"
+      },
+      "mean_pipeline_ms": 474.48971428613214,
+      "scenario": "s3_rs_vegetation",
+      "task_id": "s3_vegetation_03"
+    },
+    {
+      "correct_verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "correct_workspace_hash_identical": true,
+      "faulty_results": {
+        "solve_faulty_nodata_included": "FAIL",
+        "solve_faulty_report_mismatch": "FAIL",
+        "solve_faulty_swap_bands": "FAIL"
+      },
+      "mean_pipeline_ms": 471.91194285863145,
+      "scenario": "s3_rs_vegetation",
+      "task_id": "s3_vegetation_04"
+    }
+  ]
+}

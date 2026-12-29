@@ -1,0 +1,17 @@
+{
+  "files": {
+    "TASK_SPEC.md": {
+      "sha256": "923f639050b853db6c52d66ed2cfab4e49ee64e218ea3cf3f8ce0d8610da1ab4",
+      "size": 1553
+    },
+    "data/bands.f32": {
+      "sha256": "7b0ed4ac9a11d1bf90c54af76d37b06abfbd6bfc9f0d01ffea5b009f07a70462",
+      "size": 7392
+    },
+    "data/metadata.json": {
+      "sha256": "f776dfc0568153cc9b3dc5a1fd8825034e906f5211f5bdfd86e508abbcf88eec",
+      "size": 220
+    }
+  },
+  "snapshot_sha256": "358443c295e57a0d05a06ff192735f545aef0be408f0794e1cf3534203985b67"
+}

@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "checks": [
+    {
+      "type": "json_field",
+      "path": "out/mean.json",
+      "field": "mean",
+      "op": "approx",
+      "value": 25.0,
+      "tol": 1e-9
+    },
+    {
+      "type": "json_field",
+      "path": "out/mean.json",
+      "field": "count",
+      "op": "eq",
+      "value": 4
+    },
+    {
+      "type": "text_contains",
+      "path": "out/summary.txt",
+      "pattern": "valid mean = 25.0"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "per_tool": {
+    "read": {
+      "re_executed": 155,
+      "match_true": 24,
+      "match_false": 131,
+      "simulated": 0,
+      "skipped_unsafe": 0
+    },
+    "write": {
+      "re_executed": 74,
+      "match_true": 74,
+      "match_false": 0,
+      "simulated": 0,
+      "skipped_unsafe": 0
+    },
+    "edit": {
+      "re_executed": 72,
+      "match_true": 30,
+      "match_false": 42,
+      "simulated": 0,
+      "skipped_unsafe": 0
+    },
+    "bash": {
+      "re_executed": 34,
+      "match_true": 10,
+      "match_false": 24,
+      "simulated": 0,
+      "skipped_unsafe": 597
+    },
+    "filesystem_create_directory": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 6,
+      "skipped_unsafe": 0
+    },
+    "filesystem_read_multiple_files": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 2,
+      "skipped_unsafe": 0
+    },
+    "filesystem_directory_tree": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 4,
+      "skipped_unsafe": 0
+    },
+    "grep": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 29,
+      "skipped_unsafe": 0
+    },
+    "filesystem_read_text_file": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 10,
+      "skipped_unsafe": 0
+    },
+    "filesystem_list_directory": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 25,
+      "skipped_unsafe": 0
+    },
+    "filesystem_write_file": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 12,
+      "skipped_unsafe": 0
+    },
+    "filesystem_edit_file": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 3,
+      "skipped_unsafe": 0
+    },
+    "filesystem_get_file_info": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 4,
+      "skipped_unsafe": 0
+    },
+    "todowrite": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 25,
+      "skipped_unsafe": 0
+    },
+    "wigolo_research": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 5,
+      "skipped_unsafe": 0
+    },
+    "wigolo_search": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 27,
+      "skipped_unsafe": 0
+    },
+    "wigolo_fetch": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 12,
+      "skipped_unsafe": 0
+    },
+    "openclaw_openclaw_web_search": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 3,
+      "skipped_unsafe": 0
+    },
+    "websearch_web_search_exa": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 38,
+      "skipped_unsafe": 0
+    },
+    "webfetch": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 46,
+      "skipped_unsafe": 0
+    },
+    "glob": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 66,
+      "skipped_unsafe": 0
+    },
+    "task": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 39,
+      "skipped_unsafe": 0
+    },
+    "background_output": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 33,
+      "skipped_unsafe": 0
+    },
+    "invalid": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 5,
+      "skipped_unsafe": 0
+    },
+    "question": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 2,
+      "skipped_unsafe": 0
+    },
+    "skill": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 4,
+      "skipped_unsafe": 0
+    },
+    "wigolo_cache": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    },
+    "github_search_repositories": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    },
+    "github_get_file_contents": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 2,
+      "skipped_unsafe": 0
+    },
+    "filesystem_list_directory_with_sizes": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 3,
+      "skipped_unsafe": 0
+    },
+    "look_at": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 2,
+      "skipped_unsafe": 0
+    },
+    "storage_mcp_classify_storage": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 4,
+      "skipped_unsafe": 0
+    },
+    "storage_mcp_correct_storage": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    },
+    "filesystem_list_allowed_directories": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 4,
+      "skipped_unsafe": 0
+    },
+    "session_info": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 2,
+      "skipped_unsafe": 0
+    },
+    "openclaw_openclaw_gateway_status": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    },
+    "openclaw_openclaw_sessions_list": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    },
+    "openclaw_openclaw_sessions_history": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    },
+    "openclaw_openclaw_gateway_config_get": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    },
+    "filesystem_search_files": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 4,
+      "skipped_unsafe": 0
+    },
+    "sequential-thinking_sequentialthinking": {
+      "re_executed": 0,
+      "match_true": 0,
+      "match_false": 0,
+      "simulated": 1,
+      "skipped_unsafe": 0
+    }
+  },
+  "mismatch_samples": [
+    {
+      "replay_dir": "replay_1",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "offset"
+      ]
+    },
+    {
+      "replay_dir": "replay_12",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_14",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_14",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_15",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit"
+      ]
+    },
+    {
+      "replay_dir": "replay_16",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit"
+      ]
+    },
+    {
+      "replay_dir": "replay_16",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit"
+      ]
+    },
+    {
+      "replay_dir": "replay_16",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit"
+      ]
+    },
+    {
+      "replay_dir": "replay_16",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit",
+        "offset"
+      ]
+    },
+    {
+      "replay_dir": "replay_16",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit",
+        "offset"
+      ]
+    },
+    {
+      "replay_dir": "replay_16",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit",
+        "offset"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "read",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "limit",
+        "offset"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "edit",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "newString",
+        "oldString"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "edit",
+      "replay_ok": false,
+      "argument_keys": [
+        "filePath",
+        "newString",
+        "oldString"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "bash",
+      "replay_ok": false,
+      "argument_keys": [
+        "command"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "bash",
+      "replay_ok": false,
+      "argument_keys": [
+        "command"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "bash",
+      "replay_ok": false,
+      "argument_keys": [
+        "command"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "bash",
+      "replay_ok": false,
+      "argument_keys": [
+        "command"
+      ]
+    },
+    {
+      "replay_dir": "replay_18",
+      "tool_name": "bash",
+      "replay_ok": false,
+      "argument_keys": [
+        "command"
+      ]
+    }
+  ]
+}
