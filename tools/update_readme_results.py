@@ -39,14 +39,20 @@ def build_block() -> str:
         lines.append("| 场景 | 正确策略 PASS 率 | 错误策略拦截率(FAIL) | 无 sidecar UNVERIFIED 率 | K 次状态复现率 | 平均单轮耗时(ms) | API 成本 |")
         lines.append("|---|---|---|---|---|---|---|")
         ps = tb.get("per_scenario", {})
+        all_per_task = tb.get("per_task", []) or []
         for sc in sorted(ps):
             r = ps[sc]
-            rep = r.get("reproducibility", {})
-            t = r.get("timing_ms", {})
+            sub_tasks = [t for t in all_per_task if t.get("scenario") == sc]
+            if sub_tasks:
+                rep_n = sum(1 for t in sub_tasks if t.get("correct_workspace_hash_identical")) / len(sub_tasks)
+                pipe_mean = sum(float(t.get("mean_pipeline_ms") or 0) for t in sub_tasks) / len(sub_tasks)
+            else:
+                rep_n = r.get("reproducibility", {}).get("task_reproducibility_rate")
+                pipe_mean = r.get("timing_ms", {}).get("pipeline_mean", 0)
             lines.append(
                 f"| `{sc}` | {pct(r.get('correct_pass_rate'))} ({r.get('correct_pass',0)}/{r.get('correct_runs',0)}) "
                 f"| {pct(r.get('faulty_interception_rate'))} | {pct(r.get('no_sidecar_unverified_rate'))} "
-                f"| {pct(rep.get('task_reproducibility_rate'))} | {t.get('pipeline_mean', 0):.1f} | ¥0 |"
+                f"| {pct(rep_n)} | {float(pipe_mean):.1f} | ¥0 |"
             )
         ov = tb.get("overall", {})
         if ov:
