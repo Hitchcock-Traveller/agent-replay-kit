@@ -18,7 +18,7 @@ def _write_jsonl(path: Path, records: list[dict]) -> None:
 
 
 def test_redact_common_tokens_and_private_key():
-    text = "sk-testCANARY0000000000000000 ghp_abcdefghijklmnopqrstuv AKIAABCDEFGHIJKLMNOP"
+    text = "sk-testCANARY0000000000000000 " + "ghp_" + "abcdefghijklmnopqrstuv" + " " + "AKIA" + "ABCDEFGHIJKLMNOP"
     redacted, count = redact_text(text)
     assert count == 3
     assert redacted.count("[REDACTED_SECRET]") == 3

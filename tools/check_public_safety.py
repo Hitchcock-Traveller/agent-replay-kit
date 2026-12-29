@@ -24,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 SESSION_ID_RE = re.compile(r"\b(?:ses|msg)_[A-Za-z0-9]{15,}")
+GOOGLE_KEY_SHAPED_RE = re.compile(r"AIza[0-9A-Za-z_\-]{35}")
+HF_TOKEN_SHAPED_RE = re.compile(r"hf_[A-Za-z0-9]{20,}")
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PAT_RE = re.compile(r"(?:ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{60,}|-----BEGIN [A-Z ]*PRIVATE KEY-----[A-Za-z0-9+/=\s]{100,}-----END)")
 _PRIVATE_WORD_PARTS = ["China" + "Joy", "X" + "GRIDS", "Wire" + "Tapper"]
@@ -64,6 +66,10 @@ def main() -> int:
 
         if rel.replace("\\", "/").endswith("snapshot/raw_session.jsonl") and "atlantis_demo" not in text:
             violations.append({"file": rel, "rule": "raw_session_not_synthetic_atlantis_demo"})
+
+        for shaped_name, shaped_re in (("google_api_key_shaped_string", GOOGLE_KEY_SHAPED_RE), ("hf_token_shaped_string", HF_TOKEN_SHAPED_RE)):
+            if shaped_re.search(text):
+                violations.append({"file": rel, "rule": shaped_name})
 
         m = SESSION_ID_RE.search(text)
         if m:
